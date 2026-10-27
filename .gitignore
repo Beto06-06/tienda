@@ -32,12 +32,5 @@ build/
 ### VS Code ###
 .vscode/
 
-
-#Firebase credentials
-Src/main/resource/firebase/*.json
-
-
-
-src/main/resources/firebase/
 .DS_Store
 nbactions.xml
